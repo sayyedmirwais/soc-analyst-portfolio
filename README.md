@@ -9,13 +9,13 @@ Aspiring SOC / security analyst in Kitchener–Waterloo, Ontario. I bring 4+ yea
 - Google IT Support Professional Certificate (2023)
 
 ## Hands-on training — TryHackMe
-**35 rooms completed** (as of Dec 2026) and working through the **SOC Level 1** path.
+**36 rooms completed** (as of Dec 2026) and working through the **SOC Level 1** path.
 
 | Area | Rooms |
 |---|---|
 | SIEM & Splunk | 8 |
 | Phishing Analysis | 6 |
-| Network Analysis | 4 |
+| Network Analysis | 5 |
 | Threat Frameworks & Incident Response | 6 |
 | SOC Operations | 6 |
 | Foundations | 5 |
