@@ -2,7 +2,7 @@
 
 Public profile: **[tryhackme.com/p/sayyedmirwais](https://tryhackme.com/p/sayyedmirwais)**
 
-**35 rooms completed** (as of December 2026), currently working through the **SOC Level 1** path.
+**36 rooms completed** (as of December 2026), currently working through the **SOC Level 1** path.
 
 Tools used: Splunk, Elastic/Kibana, Wireshark, PhishTool, URLScan.io, Dirbuster, Linux and Windows command line.
 
@@ -44,6 +44,7 @@ Reading traffic and finding what does not belong.
 | [Introductory Networking](https://tryhackme.com/room/introtonetworking) | OSI and TCP/IP models, addressing and core protocols. |
 | [Network Traffic Basics](https://tryhackme.com/room/networktrafficbasics) | What network traffic analysis is and how to collect it. |
 | [Wireshark: The Basics](https://tryhackme.com/room/wiresharkthebasics) | Inspect packets and protocols in Wireshark. |
+| [Wireshark: Packet Operations](https://tryhackme.com/room/wiresharkpacketoperations) | Filter traffic by protocol and apply advanced display filters; read packet and protocol statistics. |
 | [ItsyBitsy](https://tryhackme.com/room/itsybitsy) | Hunt for suspicious beaconing in logs. |
 
 ## Threat Frameworks & Incident Response
